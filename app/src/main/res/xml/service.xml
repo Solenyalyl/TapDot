@@ -1,0 +1,8 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/description"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="false"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:notificationTimeout="0"
+    android:settingsActivity="cn.tapdot.clicker.MainActivity"/>
