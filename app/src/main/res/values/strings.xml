@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">轻点连点器</string>
+    <string name="description">用于显示悬浮准星与控制栏，按你设置的次数和间隔模拟点按。仅在你按下开始后执行。运行中检测前台应用切换以停止连点。不读取界面内容，不联网。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#007665</item>
+        <item name="android:windowBackground">#F2F6F6</item>
+        <item name="android:statusBarColor">#F2F6F6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#152C33</item>
+    </style>
+</resources>
